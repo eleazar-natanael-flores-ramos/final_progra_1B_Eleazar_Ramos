@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E39DCAC-A64F-19AB-EDCD-D9C2EC902754}|Veterinaria.App\\Veterinaria.App.csproj|c:\\users\\firstcash\\source\\repos\\final-veterinaria-1b\\veterinaria.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E39DCAC-A64F-19AB-EDCD-D9C2EC902754}|Veterinaria.App\\Veterinaria.App.csproj|solutionrelative:veterinaria.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B7186B-07E4-3238-5C0A-8BD1B37C1397}|Veterinaria.Modelos\\Veterinaria.Modelos.csproj|c:\\users\\firstcash\\source\\repos\\final-veterinaria-1b\\veterinaria.modelos\\clinicaveterinaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B7186B-07E4-3238-5C0A-8BD1B37C1397}|Veterinaria.Modelos\\Veterinaria.Modelos.csproj|solutionrelative:veterinaria.modelos\\clinicaveterinaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B7186B-07E4-3238-5C0A-8BD1B37C1397}|Veterinaria.Modelos\\Veterinaria.Modelos.csproj|c:\\users\\firstcash\\source\\repos\\final-veterinaria-1b\\veterinaria.modelos\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B7186B-07E4-3238-5C0A-8BD1B37C1397}|Veterinaria.Modelos\\Veterinaria.Modelos.csproj|solutionrelative:veterinaria.modelos\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.App\\Program.cs",
+              "RelativeDocumentMoniker": "Veterinaria.App\\Program.cs",
+              "ToolTip": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.App\\Program.cs",
+              "RelativeToolTip": "Veterinaria.App\\Program.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAlwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:34:36.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClinicaVeterinaria.cs",
+              "DocumentMoniker": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.Modelos\\ClinicaVeterinaria.cs",
+              "RelativeDocumentMoniker": "Veterinaria.Modelos\\ClinicaVeterinaria.cs",
+              "ToolTip": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.Modelos\\ClinicaVeterinaria.cs",
+              "RelativeToolTip": "Veterinaria.Modelos\\ClinicaVeterinaria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:32:31.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mascota.cs",
+              "DocumentMoniker": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.Modelos\\Mascota.cs",
+              "RelativeDocumentMoniker": "Veterinaria.Modelos\\Mascota.cs",
+              "ToolTip": "C:\\Users\\FirstCash\\source\\repos\\FINAL-VETERINARIA-1B\\Veterinaria.Modelos\\Mascota.cs",
+              "RelativeToolTip": "Veterinaria.Modelos\\Mascota.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:31:31.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\bin\Debug\net10.0\Veterinaria.Modelos.deps.json
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\bin\Debug\net10.0\Veterinaria.Modelos.dll
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\bin\Debug\net10.0\Veterinaria.Modelos.pdb
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.csproj.AssemblyReference.cache
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.AssemblyInfoInputs.cache
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.AssemblyInfo.cs
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.csproj.CoreCompileInputs.cache
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.dll
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\refint\Veterinaria.Modelos.dll
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\Veterinaria.Modelos.pdb
+C:\Users\FirstCash\source\repos\FINAL-VETERINARIA-1B\Veterinaria.Modelos\obj\Debug\net10.0\ref\Veterinaria.Modelos.dll

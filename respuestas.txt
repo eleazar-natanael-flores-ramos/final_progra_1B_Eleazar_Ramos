@@ -1,0 +1,209 @@
+SERIE II
+
+MAPA MENTAL DE LA SOLUCIÓN
+
+Idea central:
+Aplicación de consola para una clínica veterinaria
+
+Ramas principales:
+
+1. Mascota
+   - Nombre
+   - Tipo
+   - Edad
+   - Propietario
+   - Peso en kilogramos
+   - Representa a cada animal registrado en la clínica
+
+2. ClinicaVeterinaria
+   - Administra la información de las mascotas
+   - Registra nuevas mascotas
+   - Lista todas las mascotas
+   - Busca mascotas por nombre
+   - Muestra la mascota con mayor peso
+   - Se comunica con la base de datos SQLite
+
+3. Base de datos SQLite
+   - Archivo veterinaria.db
+   - Tabla Mascotas
+   - Guarda la información de forma permanente
+   - Permite consultar los registros aunque el programa se cierre
+
+4. Program.cs
+   - Contiene el menú principal
+   - Lee las opciones del usuario
+   - Solicita los datos desde consola
+   - Llama a los métodos de ClinicaVeterinaria
+   - Mantiene el programa funcionando hasta que el usuario decide salir
+
+5. Estructuras utilizadas
+   - Clases
+   - Métodos
+   - Propiedades
+   - Modificadores de acceso
+   - Condicionales if
+   - Estructura switch
+   - Ciclo do while
+   - Base de datos SQLite
+
+6. Evidencia de ejecución
+   - Captura del menú principal
+   - Captura del registro de una mascota
+   - Captura del listado de mascotas
+   - Captura de búsqueda por nombre
+   - Captura de mascota con mayor peso
+
+
+COMENTARIOS SOBRE LAS DECISIONES TOMADAS
+
+Para resolver el problema, decidí crear una aplicación de consola en C# porque era el tipo de aplicación solicitado en las instrucciones.
+
+Primero identifiqué los datos que debía tener cada mascota: nombre, tipo, edad, propietario y peso en kilogramos. Con base en eso, creé una clase llamada Mascota. Esta clase representa a cada animal registrado en la clínica veterinaria.
+
+La clase Mascota contiene propiedades públicas para manejar sus datos. Utilicé propiedades con get y set porque permiten acceder a la información de forma ordenada y son una práctica común en C#.
+
+También creé una clase llamada ClinicaVeterinaria. Esta clase se encarga de administrar las operaciones principales del sistema, como registrar mascotas, listar mascotas, buscar por nombre y obtener la mascota con mayor peso.
+
+Decidí separar la lógica en la clase ClinicaVeterinaria para evitar que todo el código quedara dentro de Program.cs. De esa manera, el programa queda más ordenado y fácil de entender.
+
+Para guardar la información utilicé SQLite. Elegí SQLite porque permite trabajar con una base de datos sencilla mediante un archivo local llamado veterinaria.db. Esto permite que las mascotas registradas no se pierdan al cerrar el programa.
+
+La base de datos contiene una tabla llamada Mascotas, con los campos Id, Nombre, Tipo, Edad, Propietario y PesoKilogramos.
+
+En el archivo Program.cs se creó un menú de consola. Este menú permite que el usuario seleccione una opción para registrar, listar, buscar o mostrar la mascota con mayor peso.
+
+Utilicé un ciclo do while para que el menú se repita mientras el usuario no elija salir. También utilicé switch para controlar las opciones del menú, ya que hace que el código sea más claro que usar muchos if seguidos.
+
+Se utilizaron validaciones con int.TryParse y double.TryParse para evitar errores cuando el usuario ingresa la edad o el peso. Esto ayuda a que el programa no falle si se escribe un dato incorrecto.
+
+También se usaron modificadores de acceso. Las clases Mascota y ClinicaVeterinaria son públicas para poder usarlas desde otros archivos. La cadena de conexión dentro de ClinicaVeterinaria se dejó como privada para que no pueda modificarse directamente desde fuera de la clase.
+
+La aplicación fue dividida en dos proyectos: Veterinaria.Modelos y Veterinaria.App. El proyecto Veterinaria.Modelos contiene las clases principales y la lógica de la veterinaria. El proyecto Veterinaria.App contiene la aplicación de consola que interactúa con el usuario.
+
+
+PARTES REALIZADAS DE FORMA MANUAL
+
+Las partes que realicé de forma manual fueron:
+
+- Lectura y análisis del problema.
+- Identificación de los datos que debía tener cada mascota.
+- Diseño del menú principal de la aplicación.
+- Registro de mascotas de prueba.
+- Pruebas de funcionamiento en consola.
+- Capturas de evidencia de ejecución.
+- Revisión de que las opciones funcionaran correctamente.
+- Organización de los archivos dentro del proyecto.
+
+
+PARTES REALIZADAS CON ASISTENCIA DE IA
+
+Las partes realizadas con asistencia de IA fueron:
+
+- Apoyo para organizar la estructura del proyecto.
+- Orientación para separar el proyecto en una aplicación de consola y una biblioteca de clases.
+- Apoyo para crear una estructura clara usando las clases Mascota y ClinicaVeterinaria.
+
+CONCLUSIÓN
+
+La solución desarrollada cumple con los requerimientos principales de la Serie II, ya que permite registrar mascotas, listar todas las mascotas, buscar mascotas por nombre y mostrar la mascota con mayor peso.
+
+Además, la información se guarda en una base de datos SQLite, lo que permite conservar los datos aunque el programa se cierre.
+
+La separación entre Veterinaria.Modelos y Veterinaria.App ayuda a mantener el código más organizado. También permite diferenciar la lógica del sistema y la interacción con el usuario.
+
+El uso de clases, métodos, propiedades, estructuras de control y SQLite permite que el programa sea más completo, ordenado y fácil de mantener.
+
+
+
+
+SERIE III
+
+
+1. ¿Qué error(es) tiene este código al ejecutarlo? ¿Por qué ocurre?
+
+Al revisar el código, se pueden encontrar varios errores y detalles que podrían mejorarse.
+
+El primer error está en el método Mostrar(), específicamente en esta línea:
+
+Console.WriteLine(Mascota: " + nombre)
+
+Esta línea está mal escrita porque la palabra Mascota debería ir entre comillas, ya que es un texto que se quiere mostrar en pantalla. Además, la instrucción debe finalizar con punto y coma.
+
+La forma correcta sería:
+
+Console.WriteLine("Mascota: " + nombre);
+
+Otro problema aparece en el método Main(), en la siguiente línea:
+
+Console.WriteLine(m1.tipo.ToUpper());
+
+Este error ocurre porque el atributo tipo nunca recibe un valor. Al crear el objeto, solamente se envían el nombre y la edad:
+
+Mascota m1 = new Mascota("Luna", 3);
+
+El constructor recibe esos dos datos y los asigna correctamente:
+
+this.nombre = nombre;
+this.edad = edad;
+
+Sin embargo, el atributo tipo queda vacío, es decir, con valor null. Por eso, cuando el programa intenta usar ToUpper() sobre m1.tipo, se produce un error en tiempo de ejecución llamado NullReferenceException. Esto sucede porque no se puede aplicar un método sobre un valor nulo.
+
+También se puede observar que la edad sí se guarda en el objeto, pero no se muestra en el método Mostrar(). Esto no causa un error, pero hace que la información de la mascota no se muestre completa.
+
+Además, los atributos de la clase están declarados como public. Aunque esto no impide que el programa compile, no es lo más recomendable en programación orientada a objetos, ya que cualquier parte del programa podría modificar directamente los datos de la mascota.
+
+
+2. ¿Cómo mejoraría la clase Mascota en términos de encapsulamiento?
+
+La clase Mascota se puede mejorar aplicando encapsulamiento. Actualmente, los atributos están declarados como públicos:
+
+public string nombre;
+public int edad;
+public string tipo;
+
+Esto permite que cualquier parte del programa pueda acceder y modificar directamente los datos del objeto. Aunque puede funcionar en programas pequeños, no es una buena práctica cuando se busca tener un código ordenado y seguro.
+
+Una mejor forma sería utilizar propiedades públicas con get y set, o declarar los campos como privados y controlar el acceso a ellos. Por ejemplo:
+
+Con esta mejora, los datos de la mascota se manejan de una manera más ordenada. También se agrega el parámetro tipo al constructor, para evitar que ese dato quede sin valor.
+
+Además, se podrían agregar validaciones para evitar errores, por ejemplo, que el nombre no esté vacío, que la edad no sea negativa o que el tipo de mascota no quede nulo.
+
+
+3. ¿Qué implicaciones tiene que Mascota sea una clase y no una struct y cuál recomienda?
+
+En C#, una clase es un tipo por referencia. Esto significa que cuando se crea un objeto de tipo Mascota, la variable no guarda directamente todos los datos, sino una referencia hacia el objeto en memoria.
+
+Por ejemplo, si se copia una variable de tipo Mascota en otra variable, ambas podrían apuntar al mismo objeto. Entonces, si se modifica el objeto desde una variable, el cambio también podría verse reflejado al usar la otra.
+
+En cambio, una struct es un tipo por valor. Esto significa que cuando se copia una struct, se crea una copia independiente de sus datos. Por eso, los cambios hechos en una copia no afectan directamente a la otra.
+
+Para este caso, considero que es mejor usar una clase. Una mascota representa una entidad del mundo real que tiene varios datos relacionados, como nombre, edad y tipo. Además, en el futuro podría tener más información, por ejemplo propietario, peso, raza, vacunas o historial médico.
+
+Una struct sería más adecuada para datos pequeños y simples, como coordenadas, medidas o valores que no necesitan mucha lógica interna.
+
+Por lo tanto, para representar una Mascota, recomiendo usar una clase.
+
+
+4. ¿Cómo usaría ToString() correctamente para mostrar toda la información?
+
+El método ToString() se puede usar correctamente sobrescribiéndolo dentro de la clase Mascota.
+
+Este método sirve para definir cómo se mostrará un objeto cuando se convierta a texto. Si se sobrescribe ToString(), se puede mostrar toda la información de la mascota de una forma más clara y ordenada.
+
+Por ejemplo:
+
+public override string ToString()
+{
+return $"Mascota: {Nombre}, Edad: {Edad}, Tipo: {Tipo}";
+}
+
+Luego, en el método Main(), se podría imprimir el objeto directamente:
+
+Console.WriteLine(m1);
+
+También se podría escribir:
+
+Console.WriteLine(m1.ToString());
+
+Ambas formas funcionarían, porque Console.WriteLine() llama automáticamente al método ToString() del objeto.
